@@ -1,0 +1,6 @@
+{
+  "name": "AgriSense Dashboard",
+  "description": "A modern, bright IoT agriculture monitoring dashboard designed for laypeople with simple toggle controls and visual sensor indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
